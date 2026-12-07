@@ -68,7 +68,7 @@ Lipetsk, Russia, November 11–13, 2026.
 ## Researcher Profiles
 
 - [Elina Oksenenko — ORCID](https://orcid.org/0009-0006-4646-0215)
-- [Aleksandr Egorov — ORCID](https://orcid.org/0009-0003-8477-3050)
+- [Aleksandr Jegorov — ORCID](https://orcid.org/0009-0003-8477-3050)
 
 ## Copyright
 
