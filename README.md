@@ -1,7 +1,7 @@
 
 # Neutron and Gamma Pulse Separation Using Conformal Prediction under Noise and Time Shifts
 
-**Authors:** Elina Oksenenko, Aleksandr Egorov, Irina Zaitseva, Dmitry Shlaev, Tatiana Smirnova, Natalya Breider.
+**Authors:** Elina Oksenenko, Aleksandr Jegorov, Irina Zaitseva, Dmitry Shlaev, Tatiana Smirnova, Natalya Breider.
 
 **Conference:** SUMMA 2026  
 **Status:** Accepted for publication
